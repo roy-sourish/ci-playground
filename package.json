@@ -1,0 +1,24 @@
+{
+  "name": "ci-playground",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/roy-sourish/ci-playground.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/roy-sourish/ci-playground/issues"
+  },
+  "homepage": "https://github.com/roy-sourish/ci-playground#readme",
+  "dependencies": {
+    "nanoid": "^6.0.2"
+  }
+}
