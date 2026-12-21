@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/roy-sourish/ci-playground#readme",
   "dependencies": {
-    "nanoid": "^6.0.2"
+    "nanoid": "^4.0.0"
   }
 }
